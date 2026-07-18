@@ -1,0 +1,114 @@
+Olá, essa é a documentação da linguagem básica Kosmicode, feito pelo Fox (eu).
+
+Básico:
+- Essa linguagem foi baseada em JavaScript, O java normal, Lua, e GDScript/Python.
+- Desenvolvida principalmente para Modding.
+- Versão português feita para entendimento comum. É bem provavel que você tambem encontre uma em inglês no mesmo repositorio do github.
+
+
+
+<-===Inicialização===->
+
+Um arquivo em linguagem Kosmicode pode estar em .kos (recomendado) ou em .txt
+
+Inicie o arquivo com:
+classe([Nome da classe]);
+
+(Nota: Remova os [].)
+
+<-===Tipos===->
+classe // O principal do Kosmicode. É necessário uma classe para que o interpretador saiba que seja Kosmicode.
+
+Crie uma classe usando classe()
+
+
+variavel // var // Pode ser varios tipos. É usado para guardar um valor.
+linha // lin //"coloque algo aqui" // Usado para interpretar texto.
+inteiro // int // Usado para interpretar numeros inteiros, como 1, 2, 3 e etc.
+decimal // dec // Usado para interpretar numeros decimais, como 0.2, 0.5, 1.2 e etc.
+booleano // bool // Usado para indicar se algo é verdadeiro, ou falso.
+objeto // obj // Usado para guardar Chaves e Valores. Ex.: Em {"nome":"João","entendeuMateria":verdadeiro}, "nome" é chave e "João" é valor.
+array // arr // Uma lista de coisas. Como um objeto, mas mais simples. Ex.: ["Item 1", "Meu nome é Fulano.", "Olá"]
+cor // cor // Uma cor em codigo Hexadecimal. Ex.: #FF0000 é vermelho, #00FF00 é verde, #FFFFFF é branco, etc.
+nulo // nul // Tipo em branco.
+
+numero // num // Simplesmente usado como categoria para inteiro e decimal.
+
+<-===Funções Integradas===->
+
+array([coloque um #array aqui], [coloque um #inteiro aqui]) // Retorna o item #inteiro do #array usado. 
+Ex.: var meuArray: arr = ["Oi","Olá"]; array(meuArray,1) // retornará "Oi", pois é o primeiro item de meuArray
+
+
+print([coloque uma #linha aqui]) // Irá digitar o que você colocou na aba de Debug. Precisa ser uma linha.
+
+arredondar([coloque um #numero aqui]) // Retorna o numero arrendodado em Inteiro.
+arrendodarDecimal([coloque um #numero aqui]) // O mesmo que arredondar() mas retorna um Decimal.
+
+somar([#numero aqui], [#numero aqui]) // Retorna a soma dos dois numeros.
+multiplicar([#numero aqui], [#numero aqui]) // Já dá para saber.
+dividir([#numero aqui], [#numero aqui]) // Já dá para saber.
+subtrair([#numero aqui], [#numero aqui]) // Já dá para saber.
+linha([coloque algo aqui]) // Retorna o que você colocou transformado em uma linha.
+retornar([opcional-coloque algo aqui]) // Retorna o que você colocou. Util ao fazer funções customizadas.
+
+
+<-===Outros===->
+
+"func nomeDaFuncao(meuParametroAqui){
+codigo aqui
+}"
+
+Isso cria uma funcao customizada que pode ser chamada com nomeDaFuncao(parametro)
+
+
+se(#booleano aqui) {
+codigo aqui
+}
+
+Roda o código dentro apenas se o booleano for verdadeiro
+
+nao(#booleano)
+
+Inverte o booleano. Se for falso, dá verdadeiro, se  for verdadeiro, dá falso.
+
+ou(#booleano, #outroBooleano)
+
+Retorna verdadeiro se um dos dois booleanos for verdadeiro.
+
+nem(#booleano, #outroBooleano)
+
+O nao() e o ou() juntos. Retorna verdadeiro se os dois forem falsos.
+
+e(#booleano, #outroBooleano)
+
+Se os dois forem verdadeiros, retorna verdadeiro.
+
+eNao(#booleano, #outroBooleano)
+
+O não e o "e" juntos. Retorna verdadeiro se um deles for falso, retorna falso se os dois forem verdadeiros.
+Também pode ser feito usando nao(e(#booleano, #outroBooleano))
+
+
+xNem(#booleano, #outroBooleano)
+
+O nem só que exclusivo. Se um for verdadeiro, retorna verdadeiro, se todos forem falsos, retorna falso, se todos forem verdadeiros, retorna falso.
+
+
+
+
+<-===Sintáxe===-> (acho que é assim que escreve)
+
+
+Usa ; para passar linha.
+
+é NECESSÁRIO usar classe([nome da classe]) para começar um arquivo kosmicode.
+Variáveis são sempre locais a classe.
+
+
+<-===Informações Úteis===->
+
+Você pode fazer uma extensão da linguagem para adicionar mais coisas, como imports por exemplo.
+
+O Kosmicode ainda é bem simples.
+Pretendo fazer uma Game Engine chamada Kosmium que use o Kosmicode.
